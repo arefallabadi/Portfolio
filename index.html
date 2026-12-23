@@ -1,439 +1,362 @@
 <!DOCTYPE html>
-<!-- ==============================
-    Project:        Metronic "Aircv" Frontend Freebie - Responsive HTML Template Based On Twitter Bootstrap 3.3.4
-    Version:        1.0
-    Author:         KeenThemes
-    Primary use:    Corporate, Business Themes.
-    Email:          support@keenthemes.com
-    Follow:         http://www.twitter.com/keenthemes
-    Like:           http://www.facebook.com/keenthemes
-    Website:        http://www.keenthemes.com
-    Premium:        Premium Metronic Admin Theme: http://themeforest.net/item/metronic-responsive-admin-dashboard-template/4021469?ref=keenthemes
-================================== -->
-<html lang="en" class="no-js">
-  <!-- BEGIN HEAD -->
-  <head>
-    <meta charset="utf-8" />
-    <title>Aref Allabadi</title>
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta content="width=device-width, initial-scale=1" name="viewport" />
-    <meta content="" name="description" />
-    <meta content="" name="author" />
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<title>Aref Allabadi</title>
+<meta name="claude:search" content="Personal portfolio website of Aref Allabadi, AI Solutions Specialist. Visitors chat with a small scripted bot about his work, then read his career, skills, projects, education and contact details. Liquid glass style: glossy moving drops behind glass panels on deep navy, in English and Arabic. Also called: portfolio, personal site, online CV.">
+<meta name="description" content="Aref Allabadi, AI Solutions Specialist. Chatbots and LLM-based solutions with GPT, Claude, Gemini, RAG and AI agents.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#060b26">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%230a1138'/%3E%3Ccircle cx='16' cy='16' r='10' fill='%2335d6cb'/%3E%3Ccircle cx='12.5' cy='12' r='2.6' fill='%23fff'/%3E%3C/svg%3E">
+<meta property="og:title" content="Aref Allabadi, AI Solutions Specialist">
+<meta property="og:description" content="Chatbots and LLM-based solutions with GPT, Claude, Gemini, RAG and AI agents.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--ink:#f5f8ff;--soft:#c9d3f2;--aqua:#7df3ea;--deep:#060b26}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:104px;background:var(--deep)}
+body{margin:0;color:var(--ink);font:16px/1.65 Alexandria,"Segoe UI",Tahoma,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+#liquid{position:fixed;inset:0;width:100%;height:100lvh;z-index:-1;background:radial-gradient(60% 50% at 80% 25%,#0d7f8b,transparent),radial-gradient(50% 45% at 15% 80%,#2440b8,transparent),#060b26}
+.in{max-width:1200px;margin:auto;padding-inline:clamp(16px,4vw,40px)}
+section{padding-block:clamp(44px,6vw,76px)}
+h1,h2,h3,p,ul,dl,dd{margin:0;padding:0}ul{list-style:none}
+h2{font-size:clamp(30px,4.4vw,48px);line-height:1.15;font-weight:500;letter-spacing:-.02em;margin-bottom:clamp(22px,3vw,34px);text-shadow:0 2px 24px #060b26}
+h3{font-size:20px;line-height:1.35;font-weight:600}
+[dir=rtl] :is(h2,h3){line-height:1.45;letter-spacing:0}
+a{color:var(--aqua);text-underline-offset:4px}
+.glass{position:relative;border-radius:32px;background:linear-gradient(155deg,#ffffff1f,#ffffff08 38%,#ffffff0d),#0a123b9e;-webkit-backdrop-filter:blur(18px) saturate(1.5);backdrop-filter:blur(18px) saturate(1.5);
+box-shadow:inset 0 1.5px 1px #ffffff80,inset 1.5px 0 1px #ffffff2e,inset 0 -1.5px 1px #ffffff38,inset 0 0 22px #ffffff12}
+.pad{padding:clamp(22px,3vw,34px)}
+.g{display:grid;gap:18px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;border-radius:99px;text-decoration:none;font-weight:500;color:var(--ink)}
+.btn.hot{background:linear-gradient(180deg,#a8fff7,#35d6cb);color:#03282a;box-shadow:inset 0 1.5px 1px #fff,inset 0 -6px 14px #0a9c93aa,0 12px 34px #12b5ad66}
+.btn:active,button:active{transform:scale(.97)}
+.btn,button{transition:transform .2s}
+:focus-visible{outline:3px solid #ff9a86;outline-offset:3px}
+button{font:inherit;cursor:pointer;color:inherit;border:0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<canvas id="liquid" aria-hidden="true"></canvas>
 
-    <!-- GLOBAL MANDATORY STYLES -->
-    <link
-      href="http://fonts.googleapis.com/css?family=Hind:300,400,500,600,700"
-      rel="stylesheet"
-      type="text/css"
-    />
-    <link
-      href="vendor/simple-line-icons/css/simple-line-icons.css"
-      rel="stylesheet"
-      type="text/css"
-    />
-    <link
-      href="vendor/bootstrap/css/bootstrap.min.css"
-      rel="stylesheet"
-      type="text/css"
-    />
+<style>
+.bar{position:sticky;top:14px;z-index:5;padding-inline:12px}
+nav{width:max-content;max-width:100%;margin:14px auto 0;border-radius:99px!important;display:flex;align-items:center;padding:5px;background:linear-gradient(180deg,#26326b,#151f52)!important;-webkit-backdrop-filter:none;backdrop-filter:none;box-shadow:inset 0 1.5px 1px #ffffff80,inset 0 -1.5px 1px #ffffff33,0 2px 10px #02051a8c}
+nav a[aria-current]{background:#fff;color:#0a1138}
+@media(max-width:640px){nav .top{display:none!important}}
+nav a,#lang{color:var(--ink);text-decoration:none;font-size:15px;min-height:44px;display:flex;align-items:center;padding:0 18px;border-radius:99px;white-space:nowrap}
+@media(hover:hover){nav a:not([aria-current]):hover{background:#ffffff1f}}
+#lang{background:#ffffff24;margin-inline-start:6px;font-weight:500;justify-content:center}
+@media(max-width:520px){nav a{font-size:13.5px;padding:0 10px}#lang{font-size:13.5px;padding:0 13px;margin-inline-start:2px}}
+</style>
+<div class="bar"><nav class="glass" aria-label="Main"><a class="top" href="#top" data-t="n0">Home</a><a href="#career" data-t="n1">Career</a><a href="#skills" data-t="n2">Skills</a><a href="#projects" data-t="n3">Projects</a><a href="#contact" data-t="n4">Contact</a><button id="lang" type="button"></button></nav></div>
 
-    <!-- PAGE LEVEL PLUGIN STYLES -->
-    <link href="css/animate.css" rel="stylesheet" />
+<style>
+.hero{padding-block:clamp(28px,5vh,64px) clamp(44px,6vw,76px)}
+h1{font-size:clamp(50px,11.4vw,148px);line-height:1;font-weight:500;letter-spacing:-.05em;white-space:nowrap;text-shadow:0 4px 40px #060b2699}
+[dir=rtl] h1{letter-spacing:0;line-height:1.35;font-size:clamp(50px,11vw,132px)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,500px);gap:clamp(28px,5vw,72px);align-items:start;margin-top:clamp(18px,2.4vw,32px)}
+.role{font-size:clamp(21px,2.4vw,30px);line-height:1.35;font-weight:500;color:#d4fffa;text-shadow:0 2px 20px #060b26,0 0 6px #060b2680}
+.lede{font-size:clamp(17px,1.5vw,20px);max-width:36ch;margin-top:14px;text-shadow:0 1px 16px #060b26,0 0 4px #060b26}
+[dir=rtl] .end h2{font-size:clamp(30px,4.4vw,52px);max-width:20ch}
+[dir=rtl] .two{margin-top:clamp(20px,4vw,64px)}
+.go{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.go .glass{border-radius:99px}
+.chat{height:440px;display:flex;flex-direction:column;overflow:hidden}
+.ch{display:flex;align-items:center;gap:12px;padding:16px 20px 14px;border-bottom:1px solid #ffffff24}
+.orb{flex:none;width:40px;height:40px;border-radius:50%;background:radial-gradient(circle at 34% 26%,#fff 0 7%,#ffffff00 20%),radial-gradient(circle at 70% 80%,#ff8f7a,#ff8f7a00 45%),radial-gradient(circle at 40% 40%,#8ffff6,#12b5ad 55%,#0a3f7c);box-shadow:inset 0 -3px 8px #03143f99,0 0 18px #12b5ad80}
+.ch b{display:block;font-weight:600;line-height:1.35}.ch span span{font-size:13px;color:var(--soft)}
+#log{flex:1;overflow-y:auto;padding:16px 20px;display:flex;flex-direction:column;gap:9px;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#ffffff40 transparent;-webkit-mask:linear-gradient(transparent,#000 16px calc(100% - 16px),transparent);mask:linear-gradient(transparent,#000 16px calc(100% - 16px),transparent)}
+#log>div{max-width:88%;padding:10px 16px;font-size:15px;line-height:1.6;border-radius:20px;white-space:pre-line;overflow-wrap:anywhere}
+#log .b{background:#ffffff24;align-self:flex-start;border-end-start-radius:6px;box-shadow:inset 0 1px 0 #ffffff40}
+#log .u{background:linear-gradient(180deg,#8ff8ef,#3bd9ce);color:#03282a;align-self:flex-end;border-end-end-radius:6px}
+#log .m{padding:0 6px;font-size:13px;color:var(--soft);align-self:flex-start;margin-top:-3px}
+.dots i{display:inline-block;width:7px;height:7px;border-radius:50%;background:#fff;margin-inline-end:4px;animation:dot 1s infinite}
+.dots i:nth-child(2){animation-delay:.15s}.dots i:nth-child(3){animation-delay:.3s}
+@keyframes dot{40%{transform:translateY(-4px)}}
+#qs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px;padding:6px 14px 12px}
+#qs button{min-height:44px;border-radius:99px;padding:0 2px;white-space:nowrap;font-size:14px;background:#ffffff1c;box-shadow:inset 0 1px 0 #ffffff59,inset 0 0 0 1px #ffffff1f}
+@media(hover:hover){#qs button:hover{background:#ffffff38}}
+.chat form{display:flex;gap:8px;padding:0 14px 14px}
+.chat input{flex:1;height:50px;border:0;border-radius:99px;padding:0 20px;font:16px Alexandria,sans-serif;background:#02061f99;color:var(--ink);box-shadow:inset 0 2px 6px #00000080,inset 0 -1px 0 #ffffff40}
+.chat input::placeholder{color:#b6c1e6}
+.chat input:focus-visible{outline-offset:-3px}
+.chat form button{height:50px;padding:0 22px;border-radius:99px;font-weight:500;background:#fff;color:#0a1138}
+.fine{font-size:14px;color:var(--ink);margin-top:12px;padding-inline:20px;text-shadow:0 1px 8px #060b26}
+@media(max-width:900px){.two{grid-template-columns:minmax(0,1fr)}.chat{height:510px}}
+</style>
+<header class="hero" id="top"><div class="in">
+<h1 data-t="name">Aref Allabadi</h1>
+<div class="two">
+<div>
+<p class="role" data-t="role">AI Solutions Specialist</p>
+<p class="lede" data-t="lede">I build chatbots and LLM-based solutions, and I work directly with the customers who use them.</p>
+<div class="go"><a class="btn hot" href="mailto:labadiaref@gmail.com" data-t="mail">Email me</a><a class="btn glass" href="https://www.linkedin.com/in/arefallabadi/" data-t="li">See my LinkedIn</a></div>
+</div>
+<div>
+<div class="chat glass">
+<div class="ch"><span class="orb"></span><span><b data-t="bot">Aref's assistant</b><span data-t="botsub">Ask about his work</span></span></div>
+<div id="log" role="log" aria-live="polite" tabindex="0" aria-label="Chat"></div>
+<div id="qs"></div>
+<form id="f"><input id="q" autocomplete="off" maxlength="120" aria-label="Your question" placeholder="Type a question"><button data-t="send">Send</button></form>
+</div>
+<p class="fine" data-t="fine">A small scripted bot. It matches your question to an intent, right here in your browser.</p>
+</div>
+</div>
+</div></header>
 
-    <!-- THEME STYLES -->
-    <link href="css/layout.min.css" rel="stylesheet" type="text/css" />
+<style>
+.about{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center;padding:14px}
+.about img{width:100%;height:100%;max-height:440px;aspect-ratio:4/5;object-fit:cover;object-position:35% 12%;display:block;border-radius:22px}
+.about>div{padding:clamp(8px,2vw,24px);padding-inline-start:0}
+.about h2{margin-bottom:18px;font-size:clamp(27px,3.4vw,40px);text-wrap:balance}
+.about p{font-size:17px;color:var(--soft);max-width:60ch}.about p+p{margin-top:12px}
+.num{display:flex;align-items:center;gap:20px;margin-top:26px;padding-top:24px;border-top:1px solid #ffffff2e}
+.num b{flex:none;font-size:clamp(48px,6vw,76px);line-height:1;font-weight:500;letter-spacing:-.04em;color:var(--aqua)}
+.num span{font-size:17px;line-height:1.5;max-width:32ch}
+@media(max-width:760px){.about{grid-template-columns:minmax(0,1fr);gap:8px}.about img{aspect-ratio:1/1;object-position:35% 4%}.about>div{padding:16px 10px 14px}}
+</style>
+<section><div class="in"><div class="glass about">
+<img src="img/aref.jpg" alt="Aref Allabadi in a grey suit and sunglasses beside a stone wall" data-a="alt">
+<div>
+<h2 data-t="ah">From web applications to chatbots to AI solutions</h2>
+<p data-t="a1">I started by building web applications, moved on to chatbots, and now work on AI solutions with GPT, Claude and Gemini. I know both the conversation and the code behind it.</p>
+<p data-t="a2">I bring an analytical approach, a strong work ethic and a passion for learning what comes next.</p>
+<div class="num"><b dir="ltr">20+</b><span data-t="s0">chatbots built or contributed to, for banking, government, telecom and other sectors</span></div>
+</div>
+</div></div></section>
 
-    <!-- Favicon -->
-    <link rel="shortcut icon" href="favicon.ico" />
-  </head>
-  <!-- END HEAD -->
+<style>
+#jobs{grid-template-columns:repeat(3,minmax(0,1fr))}
+#jobs .r2{grid-column:span 2}#jobs .r3{grid-column:1/-1}
+#jobs .pad .co{margin-top:0;font-size:16px;color:var(--aqua)!important;margin-bottom:14px;font-weight:500}
+#jobs .rs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:24px clamp(24px,4vw,56px)}
+#jobs time{display:block;font-size:14px;color:var(--soft);margin-top:4px}
+#jobs p{margin-top:10px;color:var(--soft);font-size:15.5px;max-width:52ch}
+#jobs .r3 h3{font-size:clamp(22px,2.6vw,30px)}
+#jobs .r3 p{font-size:17px;color:var(--ink)}
+@media(max-width:820px){#jobs{grid-template-columns:minmax(0,1fr)}#jobs>*{grid-column:auto!important}#jobs .rs>div+div{padding-top:22px;border-top:1px solid #ffffff2e}}
+</style>
+<section id="career"><div class="in"><h2 data-t="ch">Career</h2><div class="g" id="jobs"></div></div></section>
 
-  <!-- BODY -->
-  <body id="body" data-spy="scroll" data-target=".header">
-    <!--========== HEADER ==========-->
-    <header class="header navbar-fixed-top">
-      <!-- Navbar -->
-      <nav class="navbar" role="navigation">
-        <div class="container">
-          <!-- Brand and toggle get grouped for better mobile display -->
-          <div class="menu-container js_nav-item">
-            <button
-              type="button"
-              class="navbar-toggle"
-              data-toggle="collapse"
-              data-target=".nav-collapse"
-            >
-              <span class="sr-only">Toggle navigation</span>
-              <span class="toggle-icon"></span>
-            </button>
+<style>
+#sk{grid-template-columns:repeat(3,minmax(0,1fr))}
+#sk>*{padding:24px 26px}
+#sk p{color:var(--soft);margin-top:8px;font-size:15.5px}
+#sk .w{grid-column:span 2}#sk .all{grid-column:1/-1;padding:clamp(24px,3vw,36px)}
+#sk .all h3{font-size:clamp(24px,3vw,34px);font-weight:500}
+#sk ul{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+#sk li{padding:7px clamp(12px,1.4vw,17px);border-radius:12px;font-size:clamp(16px,1.4vw,17.5px);background:#7df3ea1f;color:#dffffc}
+@media(max-width:820px){#sk{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-flow:dense}#sk .w{grid-column:1/-1}#sk>:last-child{grid-column:1/-1}}
+@media(max-width:520px){#sk{gap:14px}#sk>*{padding:20px 18px}#sk>.t{grid-column:1/-1}#sk>:last-child{grid-column:auto}}
+</style>
+<section id="skills"><div class="in"><h2 data-t="sh">What I work with</h2><div class="g" id="sk"></div></div></section>
 
-            <!-- Logo -->
-            <div class="logo">
-              <a class="logo-wrap" href="#body">
-                <!-- <img class="logo-img logo-img-main" src="img/logo.png" alt="Asentus Logo"> -->
-                <!-- <img class="logo-img logo-img-active" src="img/logo-dark.png" alt="Asentus Logo"> -->
-              </a>
-            </div>
-            <!-- End Logo -->
-          </div>
+<style>
+.work{padding:clamp(24px,3vw,36px);margin-bottom:18px}.work h3{font-size:clamp(23px,2.8vw,32px);font-weight:500}.work p{margin-top:10px;font-size:17px;max-width:74ch}.work .te{color:var(--soft);font-size:15.5px;max-width:none}
+.pg{grid-template-columns:repeat(2,minmax(0,1fr))}
+.pg article{padding:14px;display:flex;flex-direction:column}
+.pg svg{width:100%;height:auto;display:block;border-radius:22px}
+.pg article>div{padding:22px 14px 12px;display:flex;flex-direction:column;flex:1;align-items:flex-start}
+.pg h3{font-size:24px}
+.pg p{margin-top:8px;font-size:16px}
+.pg .te{color:var(--soft);font-size:15px;margin-bottom:18px}
+.pg .btn{margin-top:auto;background:#ffffff24;box-shadow:inset 0 1.5px 1px #ffffff80,inset 0 -1px 1px #ffffff33;min-height:46px;font-size:15px}
+.pg .btn:hover{background:#ffffff40}
+@media(max-width:760px){.pg{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="projects"><div class="in">
+<h2 data-t="ph2">Projects</h2>
+<div class="glass work"><h3 data-t="w1">Chatbots and AI solutions for companies</h3>
+<p data-t="w2">At Arabot and Cyber Correlate I have built or contributed to 20+ chatbots for banking, government, telecom and other sectors. Client names are left out on purpose.</p>
+<p class="te"><bdi dir="ltr">GPT, Claude, Gemini, RAG, Node.js, REST APIs, Flow Designer, Amazon Lex, WhatsApp Business API, Voice Bots</bdi></p></div>
+<div class="g pg">
+<article class="glass">
+<svg viewBox="0 0 560 270" aria-hidden="true"><defs><linearGradient id="a" x2=".6" y2="1"><stop stop-color="#5ff0e5"/><stop offset="1" stop-color="#0a6f9c"/></linearGradient><linearGradient id="w" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#c9fbf6"/></linearGradient><linearGradient id="n" y2="1"><stop stop-color="#2b47c9"/><stop offset="1" stop-color="#0b1550"/></linearGradient><linearGradient id="c" x2=".6" y2="1"><stop stop-color="#ffb29f"/><stop offset="1" stop-color="#d93f5e"/></linearGradient><linearGradient id="gl" y2="1"><stop stop-color="#fff" stop-opacity=".75"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>
+<rect width="560" height="270" fill="url(#a)"/><circle cx="70" cy="236" r="86" fill="#fff" opacity=".13"/><circle cx="500" cy="36" r="64" fill="#fff" opacity=".13"/>
+<path d="M112 46h196a36 36 0 0 1 36 36v34a36 36 0 0 1-36 36H142l-44 28 8-32a36 36 0 0 1-30-32V82a36 36 0 0 1 36-36z" fill="url(#w)"/><path d="M118 86h170M118 113h110" stroke="#0b1550" stroke-width="11" stroke-linecap="round"/>
+<path d="M446 122H288a36 36 0 0 0-36 36v28a36 36 0 0 0 36 36h140l44 26-8-31a36 36 0 0 0 18-31v-28a36 36 0 0 0-36-36z" fill="url(#n)"/><rect x="268" y="129" width="200" height="26" rx="13" fill="url(#gl)" opacity=".5"/><g fill="#fff"><circle cx="322" cy="176" r="11"/><circle cx="367" cy="176" r="11"/></g><circle cx="412" cy="176" r="11" fill="#ff8f7a"/></svg>
+<div><h3>Together Media</h3>
+<p data-t="p1">An educational social media platform where people around the world exchange experiences and talk through chat rooms.</p>
+<p class="te"><bdi>React, Redux, MySQL, Node.js, Express</bdi></p>
+<a class="btn" href="https://github.com/together-project-5/MERAKI_Academy_Project_5" data-t="gh1">Open on GitHub</a></div>
+</article>
+<article class="glass">
+<svg viewBox="0 0 560 270" aria-hidden="true"><rect width="560" height="270" fill="url(#c)"/><circle cx="486" cy="232" r="92" fill="#fff" opacity=".13"/><circle cx="60" cy="44" r="60" fill="#fff" opacity=".13"/>
+<path d="M152 104v-18a34 34 0 0 1 68 0v18" fill="none" stroke="#fff" stroke-width="11" stroke-linecap="round"/><path d="M124 96h124a16 16 0 0 1 16 14l10 100a20 20 0 0 1-20 22H118a20 20 0 0 1-20-22l10-100a16 16 0 0 1 16-14z" fill="url(#n)"/><rect x="118" y="103" width="136" height="24" rx="12" fill="url(#gl)" opacity=".5"/>
+<rect x="350" y="112" width="136" height="120" rx="20" fill="url(#w)"/><path d="M350 148h136M418 112v52" stroke="#12b5ad" stroke-width="13"/>
+<path d="M286 92q32-26 66-4m0 0l-8-24m8 24l-25 5M334 200q-26 26-52 4m0 0l4 24m-4-24l24-3" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+<div><h3>Jordan Commerce</h3>
+<p data-t="p2">An e-commerce website where users buy, exchange and sell items, and add, edit or delete their own products.</p>
+<p class="te"><bdi>React, MongoDB, Node.js, Express</bdi></p>
+<a class="btn" href="https://github.com/synergy-project-4/MERAKI_Academy_Project_4" data-t="gh2">Open on GitHub</a></div>
+</article>
+</div></div></section>
 
-          <!-- Collect the nav links, forms, and other content for toggling -->
-          <div class="collapse navbar-collapse nav-collapse">
-            <div class="menu-container">
-              <ul class="nav navbar-nav navbar-nav-right">
-                <li class="js_nav-item nav-item">
-                  <a class="nav-item-child nav-item-hover" href="#body">Home</a>
-                </li>
-                <li class="js_nav-item nav-item">
-                  <a class="nav-item-child nav-item-hover" href="#about"
-                    >About</a
-                  >
-                </li>
-                <li class="js_nav-item nav-item">
-                  <a class="nav-item-child nav-item-hover" href="#experience"
-                    >Education History</a
-                  >
-                </li>
-                <li class="js_nav-item nav-item">
-                  <a class="nav-item-child nav-item-hover" href="#work"
-                    >Projects</a
-                  >
-                </li>
-                <li class="js_nav-item nav-item">
-                  <a class="nav-item-child nav-item-hover" href="#contact"
-                    >Contact</a
-                  >
-                </li>
-              </ul>
-            </div>
-          </div>
-          <!-- End Navbar Collapse -->
-        </div>
-      </nav>
-      <!-- Navbar -->
-    </header>
-    <!--========== END HEADER ==========-->
+<style>
+.more{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:30px clamp(28px,5vw,64px)}
+.more p{color:var(--soft);margin-top:6px;font-size:15.5px}
+@media(max-width:700px){.more{grid-template-columns:minmax(0,1fr);gap:22px}.more div+div{padding-top:22px;border-top:1px solid #ffffff2e}}
+</style>
+<section><div class="in"><h2 data-t="eh">Education and beyond</h2><div class="glass pad more">
+<div><h3 data-t="e1">Immersive Full-Stack Web Development Bootcamp</h3><p data-t="e1b">MERAKI Academy, Mar 2021 to Sep 2021. Over 1000 hours of individual and group projects.</p></div>
+<div><h3 data-t="e2">B.Sc. in Software Engineering</h3><p data-t="e2b">WISE University (World Islamic Sciences & Education), Sep 2017 to Jun 2021.</p></div>
+<div><h3 data-t="d1">Freelance graphic designer</h3><p data-t="d1b">Since January 2023, with Adobe Illustrator and Photoshop.</p></div>
+<div><h3 data-t="v1">Volunteer scout leader</h3><p data-t="v1b">Alwefaq Scouting Group, since June 2023.</p></div>
+</div></div></section>
 
-    <!--========== SLIDER ==========-->
-    <div
-      class="promo-block parallax-window"
-      data-parallax="scroll"
-      data-image-src="img/3.jpeg"
-    >
-      <div class="container">
-        <div class="row">
-          <div class="col-sm-6">
-            <div class="promo-block-divider">
-              <h1 class="promo-block-title">
-                Aref <br />
-                Allabadi
-              </h1>
-              <p class="promo-block-text">Full Stack Software Engineer</p>
-            </div>
-            <ul class="list-inline">
-              <li>
-                <a
-                  href="https://www.facebook.com/aref.allabadi"
-                  class="social-icons"
-                  ><i class="icon-social-facebook"></i
-                ></a>
-              </li>
-              <!-- <li><a href="#" class="social-icons"><i class="icon-social-twitter"></i></a></li> -->
-              <!-- <li><a href="#" class="social-icons"><i class="icon-social-dribbble"></i></a></li> -->
-              <!-- <li><a href="#" class="social-icons"><i class="icon-social-behance"></i></a></li> -->
-              <li>
-                <a
-                  href="https://www.linkedin.com/in/arefallabadi/"
-                  class="social-icons"
-                  ><i class="icon-social-linkedin"></i
-                ></a>
-              </li>
-            </ul>
-          </div>
-        </div>
-        <!--// end row -->
-      </div>
-    </div>
-    <!--========== SLIDER ==========-->
+<style>
+.end{padding-bottom:clamp(40px,6vw,80px)}
+.end .glass{padding:clamp(28px,5vw,60px)}
+.end h2{font-size:clamp(34px,5.6vw,68px);max-width:16ch;text-wrap:balance}
+.end ul{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.end li a{display:block;padding:16px 20px;border-radius:22px;text-decoration:none;color:var(--ink);background:#ffffff1c;box-shadow:inset 0 1.5px 1px #ffffff66,inset 0 -1px 1px #ffffff2b;font-size:15px;overflow-wrap:anywhere;height:100%}
+.end li a:hover{background:#ffffff38}
+.end li b{display:block;color:var(--aqua);font-weight:500}
+@media(max-width:980px){.end ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.end ul{grid-template-columns:minmax(0,1fr)}}
+</style>
+<footer class="end" id="contact"><div class="in"><div class="glass">
+<h2 data-t="kh">Have a chatbot or AI project? Write to me.</h2>
+<ul>
+<li><a href="mailto:labadiaref@gmail.com"><b data-t="k1">Email</b><bdi>labadiaref@gmail.com</bdi></a></li>
+<li><a href="tel:+962780949568"><b data-t="k2">Phone</b><bdi dir="ltr">(+962) 7 8094 9568</bdi></a></li>
+<li><a href="https://www.linkedin.com/in/arefallabadi/"><b>LinkedIn</b><bdi dir="ltr">@arefallabadi</bdi></a></li>
+<li><a href="https://github.com/arefallabadi"><b>GitHub</b><bdi dir="ltr">@arefallabadi</bdi></a></li>
+</ul>
+</div></div></footer>
 
-    <!--========== PAGE LAYOUT ==========-->
-    <!-- About -->
-    <div id="about">
-      <div class="container content-lg">
-        <div class="row">
-          <div class="col-sm-3 sm-margin-b-30">
-            <div class="text-right sm-text-left">
-              <h2 class="margin-b-0">Intro</h2>
-              <p>Who Is Aref ?</p>
-            </div>
-          </div>
-          <div class="col-sm-8 col-sm-offset-1">
-            <div class="margin-b-60">
-              <p>
-                I am a passionate, analytical and hardworking software engineer.
-                I am proud that I love to learn and develop myself.
-              </p>
-              <p>I have many skills in web developer</p>
-            </div>
+<script>
+{
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const LI='https://www.linkedin.com/in/arefallabadi/', GH='https://github.com/arefallabadi';
 
-            <!-- Progress Box -->
-            <div class="progress-box">
-              <h5>
-                JavaSript <span class="color-heading pull-right"></span>
-              </h5>
-              <!-- <div class="progress">
-                                <div class="progress-bar bg-color-base" role="progressbar" data-width="87"></div>
-                            </div> -->
-            </div>
-            <div class="progress-box">
-              <h5>HTML5 <span class="color-heading pull-right"></span></h5>
-              <!-- <div class="progress">
-                                <div class="progress-bar bg-color-base" role="progressbar" data-width="96"></div>
-                            </div> -->
-            </div>
-            <div class="progress-box">
-              <h5>CSS <span class="color-heading pull-right"></span></h5>
-              <!-- <div class="progress">
-                                <div class="progress-bar bg-color-base" role="progressbar" data-width="52"></div>
-                            </div> -->
-            </div>
-            <div class="progress-box">
-              <h5>React <span class="color-heading pull-right"></span></h5>
-              <!-- <div class="progress">
-                                <div class="progress-bar bg-color-base" role="progressbar" data-width="77"></div>
-                            </div> -->
-            </div>
-            <div class="progress-box">
-              <h5>Redux <span class="color-heading pull-right"></span></h5>
-            </div>
-            <div class="progress-box">
-              <h5>jQuery <span class="color-heading pull-right"></span></h5>
-            </div>
-            <div class="progress-box">
-              <h5>MongoDB <span class="color-heading pull-right"></span></h5>
-            </div>
-            <div class="progress-box">
-              <h5>MySQL <span class="color-heading pull-right"></span></h5>
-            </div>
-            <div class="progress-box">
-              <h5>Node.js<span class="color-heading pull-right"></span></h5>
-            </div>
-            <div class="progress-box">
-              <h5>Express <span class="color-heading pull-right"></span></h5>
-            </div>
+// Arabic text. The English text lives in the HTML itself.
+const AR={n1:'المسيرة',n2:'المهارات',n3:'المشاريع',n4:'التواصل',name:'عارف اللبدي',role:'أخصائي حلول الذكاء الاصطناعي',
+lede:'أبني روبوتات محادثة وحلولاً تعتمد على النماذج اللغوية الكبيرة، وأعمل مباشرة مع العملاء الذين يستخدمونها.',
+mail:'راسلني',li:'حسابي على LinkedIn',bot:'مساعد عارف',botsub:'اسأل عن عمله',send:'إرسال',ph:'اكتب سؤالك',
+fine:'روبوت صغير بردود مكتوبة مسبقاً. يطابق سؤالك مع النية المناسبة داخل متصفحك.',
+alt:'عارف اللبدي ببدلة رمادية ونظارة شمسية بجانب جدار حجري',
+ah:'من تطبيقات الويب إلى روبوتات المحادثة ثم حلول الذكاء الاصطناعي',
+a1:'بدأت ببناء تطبيقات الويب، ثم انتقلت إلى روبوتات المحادثة، وأعمل اليوم على حلول ذكاء اصطناعي باستخدام GPT وClaude وGemini. أعرف المحادثة والكود الذي خلفها.',
+a2:'أعتمد على التفكير التحليلي والالتزام في العمل وشغف التعلّم المستمر.',
+s0:'أكثر من 20 روبوت محادثة بنيتها أو ساهمت فيها',s1:'البنوك',s2:'القطاع الحكومي',s3:'الاتصالات',
+ch:'المسيرة المهنية',sh:'ما أعمل به',ph2:'مشروعان يمكنك فتحهما',
+p1:'منصة تواصل اجتماعي تعليمية يتبادل فيها الناس حول العالم خبراتهم ويتحدثون عبر غرف الدردشة.',
+p2:'موقع تجارة إلكترونية يشتري فيه المستخدمون السلع ويتبادلونها ويبيعونها، ويديرون منتجاتهم بأنفسهم.',
+gh1:'افتح Together Media على GitHub',gh2:'افتح Jordan Commerce على GitHub',
+eh:'التعليم',e1:'معسكر تطوير الويب الشامل',e1b:'أكاديمية MERAKI، من آذار 2021 إلى أيلول 2021. أكثر من 1000 ساعة من المشاريع الفردية والجماعية.',
+e2:'بكالوريوس هندسة البرمجيات',e2b:'جامعة العلوم الإسلامية العالمية، من أيلول 2017 إلى حزيران 2021.',
+dh:'التصميم',d1:'مصمم جرافيك مستقل',d1b:'منذ كانون الثاني 2023، باستخدام Adobe Illustrator وPhotoshop.',
+vh:'التطوع',v1:'قائد كشفي',v1b:'مجموعة الوفاق الكشفية، منذ حزيران 2023.',
+kh:'لديك مشروع روبوت محادثة أو ذكاء اصطناعي؟ راسلني.',k1:'البريد',k2:'الهاتف'};
 
-            <!-- End Progress Box -->
-          </div>
-        </div>
-        <!--// end row -->
-      </div>
-    </div>
-    <!-- End About -->
+const JOBS=[
+[['AI Solutions Specialist','أخصائي حلول الذكاء الاصطناعي'],'Arabot',['Jan 2026 to present','كانون الثاني 2026 حتى الآن'],['Works with customers on LLM-based solutions using GPT, Claude, Gemini, RAG and AI agents.','يعمل مع العملاء على حلول النماذج اللغوية باستخدام GPT وClaude وGemini وRAG ووكلاء الذكاء الاصطناعي.']],
+[['Chatbot Architect','مهندس روبوتات المحادثة'],'Arabot',['Nov 2023 to Dec 2025','تشرين الثاني 2023 إلى كانون الأول 2025'],['Designed, developed and tested chatbots in Flow Designer, and followed up with customers.','صمّم روبوتات المحادثة وطوّرها واختبرها في Flow Designer، وتابع مع العملاء.']],
+[['Chatbot Developer','مطوّر روبوتات محادثة'],'Cyber Correlate',['Jan 2023 to Oct 2023','كانون الثاني 2023 إلى تشرين الأول 2023'],['Designed and developed chatbots with Angular, Node.js, AWS and .NET.','صمّم روبوتات المحادثة وطوّرها باستخدام Angular وNode.js وAWS و‎.NET‎']],
+[['Full Stack Developer','مطوّر ويب شامل'],'Cyber Correlate',['May 2022 to Dec 2022','أيار 2022 إلى كانون الأول 2022'],['Angular, Node.js, AWS, Git, .NET.','Angular وNode.js وAWS وGit و‎.NET‎']],
+[['Full Stack Developer','مطوّر ويب شامل'],'Globitel',['Nov 2021 to Apr 2022','تشرين الثاني 2021 إلى نيسان 2022'],['Angular, MySQL, .NET, SVN.','Angular وMySQL و‎.NET‎ وSVN.']]];
 
-    <!-- Experience -->
-    <div id="experience">
-      <div class="bg-color-sky-light" data-auto-height="true">
-        <div class="container content-lg">
-          <div class="row">
-            <div class="col-sm-3 sm-margin-b-30">
-              <div class="text-right sm-text-left">
-                <h2 class="margin-b-0">Education History</h2>
-                <p>Certificates</p>
-              </div>
-            </div>
-            <div class="col-sm-8 col-sm-offset-1">
-              <div class="row row-space-2 margin-b-4">
-                <div class="col-md-4 md-margin-b-4">
-                  <div class="service" data-height="height">
-                    <div class="service-element">
-                      <i class="service-icon icon-badge"></i>
-                    </div>
-                    <div class="service-info">
-                      <h3>MERAKI Academy | Mar 2021 - Aug 2021
-                    </h3>
-                      <p class="margin-b-5">
-                        Full Stack Software Engineer
-                        Over 300 hours 
-                        Work on individual and group projects
-                      </p>
-                    </div>
-                    <a href="https://www.meraki-academy.org" class="content-wrapper-link"></a>
-                  </div>
-                </div>
-                <div class="col-md-4 md-margin-b-4">
-                  <div
-                    class="service bg-color-base wow zoomIn"
-                    data-height="height"
-                    data-wow-duration=".3"
-                    data-wow-delay=".1s"
-                  >
-                    <div class="service-element">
-                      <i
-                        class="service-icon color-white icon-badge"
-                      ></i>
-                    </div>
-                    <div class="service-info">
-                      <h3 class="color-white">WISE University | Sep 2017 - Jun 2021</h3>
-                      <p class="color-white margin-b-5">
-                        World Islamic Sciences & Education 
-B.SC in Software Engineering
-                      </p>
-                    </div>
-                    <a href="https://www.wise.edu.jo" class="content-wrapper-link"></a>
-                  </div>
-                </div>
-              <!--// end row -->
-            </div>
-          </div>
-          <!--// end row -->
-        </div>
-      </div>
-    </div>
-    <!-- End Experience -->
+const SK=[[['AI','الذكاء الاصطناعي'],'Generative AI, LLMs, GPT, Claude, Gemini, Prompt Engineering, RAG, AI Agents'],
+[['Conversational AI','المحادثة الذكية'],'Chatbot Design, Chatbot Development, Chatbot Testing, Flow Designer, NLU, Voice Bots, WhatsApp Business API, Amazon Lex, Customer Engineering'],
+[['Cloud','السحابة'],'AWS, AWS Lambda, Amazon S3, Amazon RDS, Amazon DynamoDB'],
+[['Back end','الواجهة الخلفية'],'Node.js, Express, REST APIs, PHP, .NET'],
+[['Front end','الواجهة الأمامية'],'JavaScript, TypeScript, HTML, CSS, React, Redux, Angular, Angular Material UI, jQuery, Bootstrap'],
+[['Databases','قواعد البيانات'],'MongoDB, MySQL, SQLMS'],
+[['Tools','الأدوات'],'Git, SVN, Jira, Zoho, Draw.io, Claude Code, Cursor, GitHub Copilot'],
+[['Design','التصميم'],'Adobe Illustrator, Adobe Photoshop']];
 
-    <!-- Work -->
-    <div id="work">
-        <div class="bg-color-sky-light" data-auto-height="true">
-          <div class="container content-lg">
-            <div class="row">
-              <div class="col-sm-3 sm-margin-b-30">
-                <div class="text-right sm-text-left">
-                  <h2 class="margin-b-0">Projects</h2>
-                  <p>My Work</p>
-                </div>
-              </div>
-              <div class="col-sm-8 col-sm-offset-1">
-                <div class="row row-space-2 margin-b-4">
-                  <div class="col-md-4 md-margin-b-4">
-                    <div class="service" data-height="height">
-                      <div class="service-element">
-                        <i class="service-icon icon-gethub"></i>
-                      </div>
-                      <div class="service-info">
-                        <h3>Together Media
-                      </h3>
-                        <p class="margin-b-5">
-                            Learning social media platform. It helps us to exchange experiences with people around the world and communicate with them through chat rooms
-                        </p>
-                      </div>
-                      <a href="https://github.com/together-project-5/MERAKI_Academy_Project_5" class="content-wrapper-link"></a>
-                    </div>
-                  </div>
-                  <div class="col-md-4 md-margin-b-4">
-                    <div
-                      class="service bg-color-base wow zoomIn"
-                      data-height="height"
-                      data-wow-duration=".3"
-                      data-wow-delay=".1s"
-                    >
-                      <div class="service-element">
-                        <i
-                          class="service-icon color-white icon-gethub"
-                        ></i>
-                      </div>
-                      <div class="service-info">
-                        <h3 class="color-white">Jordan Commerce </h3>
-                        <p class="color-white margin-b-5">
-                            On this website, users can interact with each other to buy, exchange and sell items. users can create their own products, modify or delete them
-                        </p>
-                      </div>
-                      <a href="https://github.com/synergy-project-4/MERAKI_Academy_Project_4" class="content-wrapper-link"></a>
-                    </div>
-                  </div>
-                <!--// end row -->
-              </div>
-            </div>
-            <!--// end row -->
-          </div>
-        </div>
-      </div>
-    
-    <!-- End Work -->
+// Chat intents: id, [button en, ar], [answer en, ar], keywords, [link label en, ar, url]
+const BOT=[
+['work',['What does Aref do?','ماذا يعمل عارف؟'],['Aref is an AI Solutions Specialist at Arabot. He works with customers on LLM-based solutions, and before that he designed, built and tested chatbots.','عارف أخصائي حلول الذكاء الاصطناعي في Arabot. يعمل مع العملاء على حلول النماذج اللغوية، وقبلها صمّم روبوتات المحادثة وبناها واختبرها.'],/\b(do|does|job|role|work|who|about|career|experience|arabot)\b|يعمل|شغل|عمل|وظيف|مين|من هو|خبر/i],
+['ai_tools',['Which AI tools does he use?','ما أدوات الذكاء الاصطناعي؟'],['GPT, Claude and Gemini for models. RAG, AI agents, prompt engineering and NLU for the solution. Claude Code, Cursor and GitHub Copilot while coding.','نماذج GPT وClaude وGemini. وتقنيات RAG ووكلاء الذكاء الاصطناعي وهندسة الأوامر وNLU. وأثناء البرمجة Claude Code وCursor وGitHub Copilot.'],/\b(ai|tools?|gpt|claude|gemini|rag|agents?|llms?|models?|prompts?|skills?|tech\w*|stack|\.net|languages?)\b|ادوات|أدوات|ذكاء|مهار|تقني|نماذج/i],
+['sectors',['Which sectors?','أي قطاعات؟'],['Banking, government, telecom and other sectors. More than 20 chatbots built or contributed to.','البنوك والقطاع الحكومي والاتصالات وقطاعات أخرى. أكثر من 20 روبوت محادثة بناها أو ساهم فيها.'],/\b(sectors?|industr\w+|banks?|banking|government|telecom|clients?|customers?|many|chatbots?|bots?|whatsapp|voice)\b|قطاع|بنك|بنوك|حكوم|اتصالات|عملاء|كم|بوت|واتس/i],
+['projects',['Show me his projects','أرني مشاريعه'],['Most of his work is chatbots for companies, so client names stay private. Two projects are open on GitHub: Together Media, an educational social platform with chat rooms, and Jordan Commerce, an e-commerce website.','معظم عمله روبوتات محادثة لشركات، فأسماء العملاء خاصة. وهناك مشروعان متاحان على GitHub: ‏Together Media منصة تعليمية بغرف دردشة، وJordan Commerce موقع تجارة إلكترونية.'],/\b(projects?|github|code|portfolio|together|commerce|repo\w*)\b|مشاريع|مشروع|كود/i,['See the projects','شاهد المشاريع','#projects']],
+['contact',['How do I reach him?','كيف أتواصل معه؟'],['Email labadiaref@gmail.com or call (+962) 7 8094 9568.','البريد: labadiaref@gmail.com\nالهاتف: ‎(+962) 7 8094 9568'],/\b(contact|reach|email|mail|phone|call|hire|hiring|number|linkedin|available|cv|resume)\b|تواصل|ايميل|إيميل|بريد|هاتف|رقم|توظيف|سيرة/i,['Message him on LinkedIn','راسله على LinkedIn',LI]]];
+const SAY={hi:['Hi, I can tell you about Aref. Pick a question or type your own.','أهلاً، يمكنني أن أخبرك عن عارف. اختر سؤالاً أو اكتب سؤالك.'],
+no:['I did not catch that one. I know his work, AI tools, sectors, projects and contact details.','لم أفهم هذا السؤال. أعرف عمله وأدواته والقطاعات والمشاريع وطرق التواصل.'],
+it:['Matched intent: ','النية المطابقة: ']};
 
-    <!-- Contact -->
-    <div id="contact">
-      <div class="bg-color-sky-light">
-        <div class="container content-lg">
-          <div class="row">
-            <div class="col-sm-3 sm-margin-b-30">
-              <div class="text-right sm-text-left">
-                <h2 class="margin-b-0">Contacts</h2>
-                <p>Hire me</p>
-              </div>
-            </div>
-            <div class="col-sm-8 col-sm-offset-1">
-              <div class="row">
-                <div class="col-md-3 col-xs-6 md-margin-b-30">
-                  <h5>Location</h5>
-                  <a>Amman, Jordan</a>
-                </div>
-                <div class="col-md-3 col-xs-6 md-margin-b-30">
-                  <h5>Phone</h5>
-                  <a>(+962)7 8094 9568</a>
-                </div>
-                <div class="col-md-3 col-xs-6">
-                  <h5>Email</h5>
-                  <a href="mailto:#">labadiaref@gmail.com</a>
-                </div>
-                <div class="col-md-3 col-xs-6">
-                  <h5>Linked in</h5>
-                  <a href="https://www.linkedin.com/in/arefallabadi/">@arefallabadi</a>
-                </div>
-              </div>
-            </div>
-          </div>
-          <!--// end row -->
-        </div>
-      </div>
-    </div>
-    <!-- End Contact -->
-    <!--========== END PAGE LAYOUT ==========-->
 
-    <!--========== FOOTER ==========-->
-    <footer class="footer">
-     
-    </footer>
-    <!--========== END FOOTER ==========-->
+Object.assign(AR,{w1:'روبوتات محادثة وحلول ذكاء اصطناعي للشركات',w2:'في Arabot وCyber Correlate بنيت أو ساهمت في أكثر من 20 روبوت محادثة للبنوك والقطاع الحكومي والاتصالات وقطاعات أخرى. أسماء العملاء غير مذكورة عن قصد.',n0:'الرئيسية',s0:'روبوت محادثة بنيتها أو ساهمت فيها، للبنوك والقطاع الحكومي والاتصالات وقطاعات أخرى',ph2:'المشاريع',gh1:'افتحه على GitHub',gh2:'افتحه على GitHub',eh:'التعليم وأكثر',v1:'قائد كشفي متطوع'});
+const CH={ai_tools:['AI tools','الأدوات'],sectors:['Sectors','القطاعات'],projects:['Projects','المشاريع'],contact:['Contact','التواصل']};
+const EN={}; $$('[data-t]').forEach(e=>EN[e.dataset.t]=e.innerHTML); EN.ph=$('#q').placeholder; EN.alt=$('[data-a]').alt;
+let L=0,timer; const log=$('#log');
+const add=(c,t,link)=>{const d=document.createElement('div');d.className=c;d.textContent=t;d.dir='auto';
+ if(link){const a=document.createElement('a');a.href=link[2];a.textContent=link[L];d.append('\n',a)}
+ log.append(d);log.scrollTop=log.scrollHeight;return d};
+const answer=(text,i)=>{clearTimeout(timer);$('.dots')?.remove();add('u',text);
+ const d=add('b dots','');d.innerHTML='<i></i><i></i><i></i>';log.scrollTop=log.scrollHeight;
+ timer=setTimeout(()=>{d.remove();if(i){add('b',i[2][L],i[4]);add('m',SAY.it[L]+i[0])}else add('b',SAY.no[L])},550)};
+const find=t=>[4,3,2,1,0].map(n=>BOT[n]).find(i=>i[3].test(t));
 
-    <!-- Back To Top -->
-    <a href="javascript:void(0);" class="js-back-to-top back-to-top">Top</a>
+function show(l){L=l;const t=l?AR:EN,h=document.documentElement;h.lang=l?'ar':'en';h.dir=l?'rtl':'ltr';
+ $$('[data-t]').forEach(e=>e.innerHTML=t[e.dataset.t]);$('#q').placeholder=t.ph;$('[data-a]').alt=t.alt;
+ const b=$('#lang');b.textContent=l?'EN':'عربي';b.lang=l?'en':'ar';b.setAttribute('aria-label',l?'English':'العربية');
+ const role=j=>`<div><h3>${j[0][l]}</h3><time>${j[2][l]}</time><p>${j[3][l]}</p></div>`;
+ $('#jobs').innerHTML=[...new Set(JOBS.map(j=>j[1]))].map((c,i)=>`<div class="glass pad r${3-i}"><p class="co"><bdi>${c}</bdi></p><div class="rs">${JOBS.filter(j=>j[1]===c).map(role).join('')}</div></div>`).join('');
+ const by=n=>SK.find(s=>s[0][0]===n);
+ $('#sk').innerHTML=[['AI','all'],['Conversational AI','w'],['Cloud',''],['Front end','w'],['Back end',''],['Tools','t'],['Databases',''],['Design','']].map(([n,c])=>{const s=by(n);
+  return `<div class="glass ${c}"><h3>${s[0][l]}</h3>`+(c==='all'?`<ul>${s[1].split(', ').map(x=>`<li><bdi>${x}</bdi></li>`).join('')}</ul>`:`<p><bdi dir="ltr">${s[1]}</bdi></p>`)+'</div>'}).join('');
+ clearTimeout(timer);log.textContent='';add('u',BOT[0][1][l]);add('b',BOT[0][2][l]);add('m',SAY.it[l]+BOT[0][0]);log.scrollTop=0;
+ $('#qs').innerHTML='';BOT.slice(1).forEach(i=>{const q=document.createElement('button');q.type='button';q.textContent=CH[i[0]][l];q.onclick=()=>answer(i[1][L],i);$('#qs').append(q)});
+}
+const links=$$('nav a');
+const spy=()=>{const at=scrollY+innerHeight*.4,end=scrollY+innerHeight>document.documentElement.scrollHeight-60;let now=links[0];links.forEach(a=>{if(document.querySelector(a.hash).offsetTop<=at)now=a});if(end)now=links[links.length-1];links.forEach(a=>a===now?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'))};
+addEventListener('scroll',spy,{passive:true});addEventListener('resize',spy);
+$('#lang').onclick=()=>{show(1-L);try{localStorage.setItem('lang',L)}catch{}};
+$('#f').onsubmit=e=>{e.preventDefault();const v=$('#q').value.trim();if(!v)return;$('#q').value='';answer(v,find(v))};
+let s=0;try{s=+localStorage.getItem('lang')||0}catch{}
+show(s?1:0);spy();
 
-    <!-- JAVASCRIPTS(Load javascripts at bottom, this will reduce page load time) -->
-    <!-- CORE PLUGINS -->
-    <script src="vendor/jquery.min.js" type="text/javascript"></script>
-    <script src="vendor/jquery-migrate.min.js" type="text/javascript"></script>
-    <script
-      src="vendor/bootstrap/js/bootstrap.min.js"
-      type="text/javascript"
-    ></script>
-
-    <!-- PAGE LEVEL PLUGINS -->
-    <script src="vendor/jquery.easing.js" type="text/javascript"></script>
-    <script src="vendor/jquery.back-to-top.js" type="text/javascript"></script>
-    <script
-      src="vendor/jquery.smooth-scroll.js"
-      type="text/javascript"
-    ></script>
-    <script src="vendor/jquery.wow.min.js" type="text/javascript"></script>
-    <script src="vendor/jquery.parallax.min.js" type="text/javascript"></script>
-    <script src="vendor/jquery.appear.js" type="text/javascript"></script>
-    <script
-      src="vendor/masonry/jquery.masonry.pkgd.min.js"
-      type="text/javascript"
-    ></script>
-    <script
-      src="vendor/masonry/imagesloaded.pkgd.min.js"
-      type="text/javascript"
-    ></script>
-
-    <!-- PAGE LEVEL SCRIPTS -->
-    <script src="js/layout.min.js" type="text/javascript"></script>
-    <script
-      src="js/components/progress-bar.min.js"
-      type="text/javascript"
-    ></script>
-    <script src="js/components/masonry.min.js" type="text/javascript"></script>
-    <script src="js/components/wow.min.js" type="text/javascript"></script>
-  </body>
-  <!-- END BODY -->
+// Liquid background. Glossy drops drawn by the graphics card.
+const NB=8,cv=$('#liquid'),gl=cv.getContext('webgl',{alpha:false,antialias:false,powerPreference:'low-power'});
+const FS=`precision highp float;
+uniform vec2 R;uniform float K;uniform vec3 B[${NB}];uniform vec3 C[${NB}];
+vec3 back(vec2 p){vec2 u=p/R;vec3 c=mix(vec3(.022,.042,.15),vec3(.03,.075,.24),u.y);
+ c+=vec3(.0,.16,.2)*exp(-5.*dot(u-vec2(.85,.2),u-vec2(.85,.2)));c+=vec3(.05,.06,.3)*exp(-6.*dot(u-vec2(.1,.9),u-vec2(.1,.9)));return c;}
+vec3 env(vec3 r){float a=smoothstep(.55,.95,-r.y+.25*r.x);float b=smoothstep(.72,.8,r.x)*smoothstep(.75,.2,abs(r.y));
+ return vec3(.9,1.,1.)*a+vec3(1.,.62,.52)*b*.5+vec3(.05,.2,.4)*max(r.y,0.);}
+vec3 scene(vec2 p,float f){float s=0.;vec2 g=vec2(0.);vec3 c=vec3(0.);float w=0.;
+ for(int i=0;i<${NB};i++){vec2 d=p-B[i].xy;float r2=B[i].z*B[i].z,q=dot(d,d)+r2*.02;float v=r2/q;v*=v;s+=v;g+=-4.*v*d/q;c+=C[i]*v;w+=v;}
+ c/=w;float l=length(g)+1e-6;float e=max(l*1.2/K,.02)+f*.55;float m=smoothstep(1.-e,1.+e,s);
+ float t=sqrt(clamp(1./max(s,1.),0.,1.));t=mix(t,t*t,.25);vec3 n=vec3(-g/l*t,sqrt(max(1.-t*t,0.)));n=normalize(mix(n,vec3(0.,0.,1.),f*.45));
+ vec3 bg=back(p);if(m<.001)return bg;
+ float fr=pow(1.-n.z,2.6);vec3 r=reflect(vec3(0.,0.,-1.),n);
+ vec3 thru=back(p-n.xy*140.);
+ float li=.5+.5*dot(n,normalize(vec3(-.45,-.75,.5)));
+ vec3 o=mix(thru*1.6,c,.62)*(.16+1.0*li*li)+c*pow(max(dot(n,normalize(vec3(.5,.8,.35))),0.),2.)*.75;
+ o+=env(r)*mix(.55,.12,f)*(.35+fr)+c*fr*.7;
+ o+=vec3(1.)*pow(max(dot(r,normalize(vec3(-.42,-.62,.66))),0.),60.)*(1.-f)*.9;
+ return mix(bg,o,m);}
+void main(){vec2 p=vec2(gl_FragCoord.x,R.y*K-gl_FragCoord.y)/K;vec3 c=scene(p,0.);gl_FragColor=vec4(c,1.);}`;
+const mk=(t,x)=>{const o=gl.createShader(t);gl.shaderSource(o,x);gl.compileShader(o);if(!gl.getShaderParameter(o,gl.COMPILE_STATUS))throw Error(gl.getShaderInfoLog(o));return o};
+if(gl)try{
+ const pr=gl.createProgram();gl.attachShader(pr,mk(gl.VERTEX_SHADER,'attribute vec2 a;void main(){gl_Position=vec4(a,0.,1.);}'));gl.attachShader(pr,mk(gl.FRAGMENT_SHADER,FS));gl.linkProgram(pr);gl.useProgram(pr);
+ gl.bindBuffer(gl.ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);gl.enableVertexAttribArray(0);gl.bindAttribLocation(pr,0,'a');gl.vertexAttribPointer(gl.getAttribLocation(pr,'a'),2,gl.FLOAT,false,0,0);
+ const U=n=>gl.getUniformLocation(pr,n),u={R:U('R'),K:U('K'),B:U('B'),C:U('C')};
+ const teal=[.05,.72,.7],blue=[.12,.26,.95],coral=[1,.36,.28],aqua=[.3,.92,.95];
+ gl.uniform3fv(u.C,[teal,blue,coral,aqua,blue,teal,coral,aqua].flat());
+ // x, y (share of screen), size, drift speed, scroll speed
+ const D=[[.80,.20,.21,.23,.10],[.62,.06,.13,.31,.16],[.95,.52,.10,.37,.22],[.40,.84,.075,.29,.28],[.03,.95,.20,.19,.13],[.55,1.05,.15,.27,.18],[.24,.72,.05,.41,.32]];
+ let W,H,K,mx=-999,my=-999,px=-999,py=-999,last=0,still=matchMedia('(prefers-reduced-motion:reduce)'),scr=0;
+ const size=()=>{W=cv.clientWidth;H=cv.clientHeight;K=Math.min(devicePixelRatio||1,W<700?1.25:1);cv.width=W*K;cv.height=H*K;gl.viewport(0,0,cv.width,cv.height);gl.uniform2f(u.R,W,H);gl.uniform1f(u.K,K);dirty=true};
+ let dirty=true;const B=new Float32Array(NB*3);
+ const draw=t=>{const S=Math.min(Math.max(W,H*.72),1500),y0=scrollY,rtl=L?-1:1;t*=.001;
+  D.forEach((d,i)=>{const a=t*d[3]+i*1.9,r=d[2]*S*(W<700?.72:1),span=H+4*r;let y=d[1]*H+Math.sin(a*1.3)*H*.05-y0*d[4];y=((y+2*r)%span+span)%span-2*r;
+   const x=d[0]*W+Math.cos(a)*W*.045;B.set([rtl<0?W-x:x,y,r*(1+.05*Math.sin(a*2.1))],i*3)});
+  px+=(mx-px)*.09;py+=(my-py)*.09;B.set([px,py,mx<-900?1:S*.045],21);
+  gl.uniform3fv(u.B,B);gl.drawArrays(gl.TRIANGLES,0,3)};
+ const loop=t=>{requestAnimationFrame(loop);const moved=scrollY!==scr;if(still.matches?!(moved||dirty):!(moved||dirty||t-last>30))return;last=t;scr=scrollY;dirty=false;draw(still.matches?9000:t+9000)};
+ addEventListener('resize',size);if(matchMedia('(hover:hover)').matches&&!still.matches)addEventListener('pointermove',e=>{if(mx<-900){px=e.clientX;py=e.clientY}mx=e.clientX;my=e.clientY});
+ $('#lang').addEventListener('click',()=>dirty=true);
+ size();requestAnimationFrame(loop);
+}catch(e){console.error(e)}
+}
+</script>
+</body>
 </html>
