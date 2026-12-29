@@ -172,6 +172,7 @@ h1{font-size:clamp(50px,11.4vw,148px);line-height:1;font-weight:500;letter-spaci
 .pg .te{color:var(--soft);font-size:15px;margin-bottom:18px}
 .pg .btn{margin-top:auto;background:#ffffff24;box-shadow:inset 0 1.5px 1px #ffffff80,inset 0 -1px 1px #ffffff33;min-height:46px;font-size:15px}
 .pg .btn:hover{background:#ffffff40}
+.pg .bs{margin-top:auto;display:flex;flex-wrap:wrap;gap:10px}
 @media(max-width:760px){.pg{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section id="projects"><div class="in">
@@ -181,19 +182,17 @@ h1{font-size:clamp(50px,11.4vw,148px);line-height:1;font-weight:500;letter-spaci
 <p class="te"><bdi dir="ltr">GPT, Claude, Gemini, RAG, Node.js, REST APIs, Flow Designer, Amazon Lex, WhatsApp Business API, Voice Bots</bdi></p></div>
 <div class="g pg">
 <article class="glass">
-<svg viewBox="0 0 560 270" aria-hidden="true"><rect width="560" height="270" fill="url(#a)"/><circle cx="486" cy="226" r="90" fill="#fff" opacity=".13"/><circle cx="64" cy="48" r="60" fill="#fff" opacity=".13"/>
-<rect x="104" y="72" width="230" height="146" rx="28" fill="url(#n)"/><rect x="120" y="80" width="198" height="26" rx="13" fill="url(#gl)" opacity=".5"/><rect x="254" y="126" width="96" height="46" rx="23" fill="url(#w)"/><circle cx="280" cy="149" r="9" fill="#12b5ad"/>
-<path d="M392 214v-46M430 214v-82M468 214V96" stroke="#fff" stroke-width="22" stroke-linecap="round"/></svg>
+<svg viewBox="0 0 560 270" role="img" aria-label="Two Mizaniyati screens: the home page and the fixed items page"><defs><clipPath id="ph1"><rect x="116" y="30" width="154" height="333" rx="20"/></clipPath><clipPath id="ph2"><rect x="290" y="64" width="154" height="333" rx="20"/></clipPath></defs><rect width="560" height="270" fill="url(#a)"/><circle cx="486" cy="226" r="90" fill="#fff" opacity=".13"/><circle cx="64" cy="48" r="60" fill="#fff" opacity=".13"/>
+<rect x="110" y="24" width="166" height="345" rx="26" fill="#0b1550"/><image data-shot="home" href="img/mizaniyati-home-en.webp" x="116" y="30" width="154" height="333" clip-path="url(#ph1)"/>
+<rect x="284" y="58" width="166" height="345" rx="26" fill="#0b1550"/><image data-shot="fixed" href="img/mizaniyati-fixed-en.webp" x="290" y="64" width="154" height="333" clip-path="url(#ph2)"/></svg>
 <div><h3 data-t="p4h">Mizaniyati</h3>
 <p data-t="p4">A budgeting app in Arabic and English that tracks income, expenses, spending limits and savings, with user accounts and a PIN lock.</p>
 <p class="te"><bdi>JavaScript, Firebase, GitHub Pages, Claude Code</bdi></p>
-<a class="btn" href="https://mizaniyati.github.io" data-t="go4">Open the site</a></div>
+<div class="bs"><a class="btn" href="#mizaniyati" data-t="go5">Read the case study</a><a class="btn" href="https://mizaniyati.github.io" data-t="go4">Open the site</a></div></div>
 </article>
 <article class="glass">
-<svg viewBox="0 0 560 270" aria-hidden="true"><rect width="560" height="270" fill="url(#c)"/><circle cx="72" cy="230" r="88" fill="#fff" opacity=".13"/><circle cx="496" cy="44" r="62" fill="#fff" opacity=".13"/>
-<rect x="92" y="52" width="112" height="168" rx="20" fill="url(#n)"/><rect x="224" y="52" width="112" height="168" rx="20" fill="url(#n)"/><rect x="356" y="52" width="112" height="168" rx="20" fill="url(#n)"/>
-<g fill="url(#w)"><rect x="106" y="70" width="84" height="38" rx="10"/><rect x="106" y="118" width="84" height="38" rx="10"/><rect x="238" y="70" width="84" height="38" rx="10"/><rect x="370" y="70" width="84" height="38" rx="10"/><rect x="370" y="118" width="84" height="38" rx="10"/><rect x="370" y="166" width="84" height="38" rx="10"/></g>
-<path d="M396 89l11 11 20-22M396 137l11 11 20-22M396 185l11 11 20-22" fill="none" stroke="#12b5ad" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+<svg viewBox="0 0 560 270" role="img" aria-label="TaskHub tasks page: a table of tasks with status, assigned user and actions"><defs><clipPath id="wn"><rect x="58" y="48" width="444" height="278" rx="10"/></clipPath></defs><rect width="560" height="270" fill="url(#c)"/><circle cx="72" cy="230" r="88" fill="#fff" opacity=".13"/><circle cx="496" cy="44" r="62" fill="#fff" opacity=".13"/>
+<rect x="50" y="24" width="460" height="310" rx="18" fill="#0b1550"/><g fill="#fff" opacity=".55"><circle cx="68" cy="36" r="4"/><circle cx="82" cy="36" r="4"/><circle cx="96" cy="36" r="4"/></g><image href="img/taskhub-tasks.webp" x="58" y="48" width="444" height="278" clip-path="url(#wn)"/></svg>
 <div><h3>TaskHub</h3>
 <p data-t="p3">A full-stack system for creating, assigning and tracking team tasks. Admins manage users and tasks, users update their own work, and a dashboard sums up progress.</p>
 <p class="te"><bdi>Angular, ASP.NET Core Web API, Entity Framework Core, SQL Server, JWT</bdi></p>
@@ -220,6 +219,61 @@ h1{font-size:clamp(50px,11.4vw,148px);line-height:1;font-weight:500;letter-spaci
 <a class="btn" href="https://github.com/synergy-project-4/MERAKI_Academy_Project_4" data-t="gh2">Open on GitHub</a></div>
 </article>
 </div></div></section>
+
+<style>
+.cs{padding:clamp(24px,4vw,52px)}
+.cs .k{color:var(--aqua);font-size:16px;font-weight:500}
+.cs h2{margin:6px 0 0;font-size:clamp(28px,4vw,46px);max-width:22ch;text-wrap:balance}
+.cs h3{font-size:22px}
+.cs p{color:var(--soft);font-size:17px;max-width:62ch}
+.cs .cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,420px);gap:clamp(26px,5vw,64px);align-items:center;margin-top:clamp(24px,3vw,36px)}
+.cs .cols h3+p{margin-top:8px}.cs .cols p+h3{margin-top:24px}
+.sum{padding:clamp(20px,2.6vw,30px);border-radius:24px;background:#02061f80;box-shadow:inset 0 0 0 1px #ffffff1f}
+.sum div{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding-block:10px}
+.sum dt{color:var(--soft);font-size:16px}.sum dd{font-size:24px;font-weight:500;white-space:nowrap}
+.sum div:last-child{border-top:1px solid #ffffff38;margin-top:8px;padding-top:18px;align-items:center}
+.sum div:last-child dt{color:var(--ink);font-weight:500}.sum div:last-child dd{font-size:clamp(40px,5vw,56px);line-height:1;color:var(--aqua)}
+.shots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,3vw,36px);margin-top:clamp(34px,5vw,56px)}
+.shots figure{margin:0}
+.shots img{width:100%;height:auto;display:block;border-radius:30px;border:6px solid #0b1550;box-shadow:0 18px 44px #02051a80}
+.shots b{display:block;margin-top:18px;font-size:18px;font-weight:600}.shots figcaption{font-size:16px;color:var(--soft)}
+.dec{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px clamp(28px,5vw,64px);margin-top:20px}
+.dec b{font-weight:600;font-size:18px}.dec p{margin-top:4px;font-size:16px}
+.cs .sub{margin-top:clamp(38px,5vw,60px)}
+.cs .sub+p{margin-top:8px}
+.cs .go{margin-top:24px}
+.cs .nt{font-size:14px;margin-top:22px}
+@media(max-width:860px){.cs .cols{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:700px){.shots{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:-24px;padding-inline:24px;padding-bottom:16px;scroll-padding-inline:24px;scrollbar-width:thin;scrollbar-color:#ffffff40 transparent}.shots figure{flex:0 0 72%;scroll-snap-align:start}.dec{grid-template-columns:minmax(0,1fr);gap:20px}}
+</style>
+<section id="mizaniyati"><div class="in"><div class="glass cs">
+<p class="k" data-t="c0">Case study: Mizaniyati</p>
+<h2 data-t="c1">How much of my balance can I really spend?</h2>
+<div class="cols">
+<div><h3 data-t="c2">The problem</h3>
+<p data-t="c3">A bank balance is not spending money. Rent, installments and bills may still be waiting inside it, and a salary that arrives at the end of the month is really meant for the next one. It is easy to notice that too late.</p>
+<h3 data-t="c4">The idea</h3>
+<p data-t="c5">Set the commitments aside first, then show one clear number: what is available to spend. If something is left at the end of the month, it moves to the next.</p></div>
+<dl class="sum"><div><dt data-t="c6">Current balance</dt><dd><bdi dir="ltr">521</bdi></dd></div><div><dt data-t="c7">Reserved for next month</dt><dd><bdi dir="ltr">− 340</bdi></dd></div><div><dt data-t="c8">Available to spend</dt><dd><bdi dir="ltr">181</bdi></dd></div></dl>
+</div>
+<div class="shots" tabindex="0" role="group" aria-label="App screens">
+<figure><img data-shot="home" src="img/mizaniyati-home-en.webp" width="585" height="1266" loading="lazy" alt=""><figcaption><b data-t="f1">Home</b><span data-t="f1b">The available amount comes first, and says where it came from.</span></figcaption></figure>
+<figure><img data-shot="fixed" src="img/mizaniyati-fixed-en.webp" width="585" height="1266" loading="lazy" alt=""><figcaption><b data-t="f2">Fixed items</b><span data-t="f2b">Salary, installments and bills, each marked when it is received or paid.</span></figcaption></figure>
+<figure><img data-shot="savings" src="img/mizaniyati-savings-en.webp" width="585" height="1266" loading="lazy" alt=""><figcaption><b data-t="f3">Savings</b><span data-t="f3b">A goal, deposits and withdrawals, and how far there is to go.</span></figcaption></figure>
+</div>
+<h3 class="sub" data-t="g0">What I had to solve</h3>
+<div class="dec">
+<div><b data-t="g1">Not every salary works the same way</b><p data-t="g1b">You choose if yours covers the same month or the next one, or if your income changes. The calculation follows that choice.</p></div>
+<div><b data-t="g2">Logging has to be quick</b><p data-t="g2b">Everyday expenses can be saved as one-tap shortcuts, and in Arabic you can say the amount out loud.</p></div>
+<div><b data-t="g3">Arabic and English are equal</b><p data-t="g3b">One tap switches the language and the direction of the whole app, and Arabic digits are accepted in every amount.</p></div>
+<div><b data-t="g4">Money data is private</b><p data-t="g4b">Database rules let only the owner of a confirmed account read their data. There is an optional PIN lock, and no bank details are ever asked for.</p></div>
+</div>
+<h3 class="sub" data-t="h0">Where it is now</h3>
+<p data-t="h1">Live and free since December 2026, on phone and desktop. It can be added to the home screen like an app, and all data can be downloaded as a backup or deleted at any time.</p>
+<div class="go"><a class="btn hot" href="https://mizaniyati.github.io" data-t="h2">Try Mizaniyati</a><a class="btn glass" href="https://github.com/mizaniyati/mizaniyati.github.io" data-t="h3">See the code</a></div>
+<p class="nt" data-t="h4">The numbers and screens above are sample data.</p>
+</div></div></section>
+
 
 <style>
 .more{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:30px clamp(28px,5vw,64px)}
@@ -308,6 +362,7 @@ it:['Matched intent: ','النية المطابقة: ']};
 
 
 Object.assign(AR,{cv:'تنزيل السيرة الذاتية',p3:'نظام متكامل لإنشاء مهام الفريق وتوزيعها ومتابعتها. يدير المسؤول المستخدمين والمهام، ويحدّث كل مستخدم عمله، وتلخّص لوحة المعلومات سير العمل.',gh3:'افتحه على GitHub',p4h:'ميزانيتي',p4:'تطبيق ميزانية بالعربية والإنجليزية يتابع الدخل والمصروفات والسقوف والتوفير، مع حسابات للمستخدمين وقفل برمز.',go4:'افتح الموقع',w1:'روبوتات محادثة وحلول ذكاء اصطناعي للشركات',w2:'في Arabot وCyber Correlate بنيت أو ساهمت في أكثر من 20 روبوت محادثة للبنوك والقطاع الحكومي والاتصالات وقطاعات أخرى. أسماء العملاء غير مذكورة عن قصد.',n0:'الرئيسية',s0:'روبوت محادثة بنيتها أو ساهمت فيها، للبنوك والقطاع الحكومي والاتصالات وقطاعات أخرى',ph2:'المشاريع',gh1:'افتحه على GitHub',gh2:'افتحه على GitHub',eh:'التعليم وأكثر',v1:'قائد كشفي متطوع'});
+Object.assign(AR,{"go5": "اقرأ دراسة الحالة", "c0": "دراسة حالة: ميزانيتي", "c1": "كم أستطيع أن أصرف فعلاً من رصيدي؟", "c2": "المشكلة", "c3": "رصيدك في البنك ليس كله للصرف. قد يكون فيه الإيجار والأقساط والفواتير التي لم تُدفع بعد، والراتب الذي ينزل آخر الشهر هو في الحقيقة للشهر التالي. ومن السهل أن تنتبه لذلك متأخراً.", "c4": "الفكرة", "c5": "نحجز الالتزامات أولاً، ثم نعرض رقماً واحداً واضحاً: المتاح للصرف. وما يتبقى في آخر الشهر ينتقل إلى الشهر التالي.", "c6": "الرصيد الحالي", "c7": "محجوز للشهر القادم", "c8": "المتاح للصرف", "f1": "الرئيسية", "f1b": "المتاح للصرف في الأعلى، ومعه توضيح من أين جاء.", "f2": "البنود الثابتة", "f2b": "الراتب والأقساط والفواتير، وتعلّم كل بند عند استلامه أو دفعه.", "f3": "الادخار", "f3b": "هدف وإيداعات وسحوبات، وكم بقي للوصول.", "g0": "ما الذي كان عليّ حله", "g1": "الرواتب لا تعمل كلها بالطريقة نفسها", "g1b": "تختار إن كان راتبك يغطي الشهر نفسه أو الشهر التالي، أو إن كان دخلك متغيراً، والحساب يتبع اختيارك.", "g2": "التسجيل يجب أن يكون سريعاً", "g2b": "تحفظ المصاريف اليومية كاختصارات بكبسة واحدة، ويمكنك أن تقول المبلغ بصوتك بالعربية.", "g3": "العربية والإنجليزية بالمستوى نفسه", "g3b": "كبسة واحدة تبدّل اللغة واتجاه التطبيق كله، وتُقبل الأرقام العربية في كل خانات المبالغ.", "g4": "البيانات المالية خاصة", "g4b": "قواعد قاعدة البيانات لا تسمح بقراءة البيانات إلا لصاحب الحساب بعد تأكيد بريده. وهناك قفل اختياري برمز، ولا يطلب التطبيق أي بيانات بنكية.", "h0": "أين وصل الآن", "h1": "منشور ومجاني منذ كانون الأول 2026، ويعمل على الهاتف والكمبيوتر. يمكن إضافته إلى الشاشة الرئيسية كتطبيق، وتنزيل نسخة من كل البيانات أو حذفها في أي وقت.", "h2": "جرّب ميزانيتي", "h3": "شاهد الكود", "h4": "الأرقام والشاشات أعلاه بيانات تجريبية."});
 const CH={ai_tools:['AI tools','الأدوات'],sectors:['Sectors','القطاعات'],projects:['Projects','المشاريع'],contact:['Contact','التواصل']};
 const EN={}; $$('[data-t]').forEach(e=>EN[e.dataset.t]=e.innerHTML); EN.ph=$('#q').placeholder; EN.alt=$('[data-a]').alt;
 let L=0,timer; const log=$('#log');
@@ -321,6 +376,7 @@ const find=t=>[4,3,2,1,0].map(n=>BOT[n]).find(i=>i[3].test(t));
 
 function show(l){L=l;const t=l?AR:EN,h=document.documentElement;h.lang=l?'ar':'en';h.dir=l?'rtl':'ltr';
  $$('[data-t]').forEach(e=>e.innerHTML=t[e.dataset.t]);$('#q').placeholder=t.ph;$('[data-a]').alt=t.alt;
+ $$('[data-shot]').forEach(e=>e.setAttribute(e.tagName==='IMG'?'src':'href',`img/mizaniyati-${e.dataset.shot}-${l?'ar':'en'}.webp`));
  const b=$('#lang');b.textContent=l?'EN':'عربي';b.lang=l?'en':'ar';b.setAttribute('aria-label',l?'English':'العربية');
  const role=j=>`<div><h3>${j[0][l]}</h3><time>${j[2][l]}</time><p>${j[3][l]}</p></div>`;
  $('#jobs').innerHTML=[...new Set(JOBS.map(j=>j[1]))].map((c,i)=>`<div class="glass pad r${3-i}"><p class="co"><bdi>${c}</bdi></p><div class="rs">${JOBS.filter(j=>j[1]===c).map(role).join('')}</div></div>`).join('');
